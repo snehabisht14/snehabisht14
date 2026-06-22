@@ -12,9 +12,8 @@
 - Git & GitHub
 
 ## Projects
-- 📝 ToDo App
-- 🌦 Weather App
-- 🎬 Movie Search App
+- Password-Generator
+
 
 ## Connect with me
 LinkedIn: www.linkedin.com/in/sneha-bisht-6b056b3a3
